@@ -24,6 +24,8 @@ Next Steps:
 
 6.	US NRP team: Jen will provide comments on call proposal (attached) 
 
+       **UPDAT**E: Looks good--especially posting collaboration documents and related on github. If we should move this initial draft wiki to another github site, please advise. We are open in principle!
+
 7.	US NRP team: Jen to find out about CODE participation in Bahrain and Palestine (see attached proposal)
 
        ** UPDATE**: The meeting in Bahrain would be open to CODE on the last two days of the meeting. There is an online form at the UNSD IAEG website to register. The meeting in Palestine would be closed to nonmembers, but I will debrief you (assuming the US attends).
