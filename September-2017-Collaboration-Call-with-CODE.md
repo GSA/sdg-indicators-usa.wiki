@@ -24,7 +24,7 @@ Next Steps:
 
 6.	US NRP team: Jen will provide comments on call proposal (attached) 
 
-       **UPDAT**E: Looks good--especially posting collaboration documents and related on github. If we should move this initial draft wiki to another github site, please advise. We are open in principle!
+       **UPDATE**: Looks good--especially posting collaboration documents and related on github. If we should move this initial draft wiki to another github site, please advise. We are open in principle!
 
 7.	US NRP team: Jen to find out about CODE participation in Bahrain and Palestine (see attached proposal)
 
@@ -32,7 +32,7 @@ Next Steps:
 
 8.	US NRP team: Larry and Jen to contact GPSDD to find if CODE can participate in UNF TAG meeting
 
-       ** UPDATE**: Larry sent this email 9/11.
+       ** UPDATE**: Larry sent this email 9/8.
 
 9.	US NRP team: Jen to send current status of each of the priorities
 
