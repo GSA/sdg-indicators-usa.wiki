@@ -28,7 +28,7 @@ Next Steps:
 
 7.	US NRP team: Jen to find out about CODE participation in Bahrain and Palestine (see attached proposal)
 
-       ** UPDATE**: The meeting in Bahrain would be open to CODE on the last two days of the meeting. There is an online form at the UNSD IAEG website to register. The meeting in Palestine would be closed to nonmembers, but I will debrief you (assuming the US attends).
+       ** UPDATE**: Looks good. Probably the best fit right now is the TAG meeting in NY. The meeting in Bahrain would be open to CODE on the last two days of the meeting. There is an online form at the UNSD IAEG website to register. The meeting in Palestine would be closed to nonmembers, but I will debrief you (assuming the US attends).
 
 8.	US NRP team: Larry and Jen to contact GPSDD to find if CODE can participate in UNF TAG meeting
 
