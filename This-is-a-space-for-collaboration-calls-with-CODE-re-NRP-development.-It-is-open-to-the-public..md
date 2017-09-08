@@ -1,1 +1,0 @@
-This is a space for collaboration calls with CODE re NRP development. It is open to the public.
