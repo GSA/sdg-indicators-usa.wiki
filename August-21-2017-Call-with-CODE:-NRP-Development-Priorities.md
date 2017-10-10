@@ -1,3 +1,4 @@
+UPDATED OCTOBER 10, 2017
 
 1. Functionality
 
@@ -9,7 +10,7 @@ c. **Database Linking**: Is it possible to link to a database outside of github 
 
 d. **Updates to indicators**:  Instructions for batch uploading of updates to indicator data file using csv file format. **Status:** Not developed. US requests CODE to lead with US team input.
 
-e. **Incorporating subnational estimates and subnational indicators**: **Status:** US started whiteboarding. US requests help in thinking through this further and in expanding collaboration with SDG cities. US Lead: Angela Smithers  
+e. **Incorporating subnational estimates and subnational indicators**: **Status:** US started whiteboarding. US requests help in thinking through this further and in expanding collaboration with SDG cities. US Lead: Angela Smithers  UPDATE: Subnational Data call scheduled for 10/13.
 
 2. Transparency
 
@@ -25,12 +26,12 @@ a. **Conformance with SDMX and other metadata standards**: Guidance is needed—
 
 a. **Wide vs Tidy format**: This affects the way that disaggregated data for SDGs are entered by data providers. The benefits of US NRP transitioning to a tidy format is that it would enable greater comparability of US NRP code with UK NRP code. Accordingly, it will facilitate graphical reporting of disaggregated statistics. Phil estimates this will take about 3-4 hours of dedicated time to code and subsequently test. If the transition has a glitch, data providers can still update for indicators not featuring disaggregated statistics. **Status:** US is working on this, but would benefit from support from CODE. US Lead: Phil Ashlock.
 
-b. **Translation Guidance**: We use two methods now, specific to four different kinds of data in the NRP. For example, we use the mark down method ( .md file) to translate narrative and navigation links. We use the spreadsheet method to translate indicator names. Angela will draft translation guidance explaining the method we use for each data type; where we do not provide translation for a given data type, we will note that as well. The text should be reviewed for both technical accuracy and also accessibility by nontechnical readers (US). **Status**: US prepared initial draft but needs help in reviewing for technical accuracy and ease of reading. US requests support from CODE on this. US lead: Angela Smithers
+b. **Translation Guidance**: We use two methods now, specific to four different kinds of data in the NRP. For example, we use the mark down method ( .md file) to translate narrative and navigation links. We use the spreadsheet method to translate indicator names. Angela will draft translation guidance explaining the method we use for each data type; where we do not provide translation for a given data type, we will note that as well. The text should be reviewed for both technical accuracy and also accessibility by nontechnical readers (US). **Status**: US prepared initial draft but needs help in reviewing for technical accuracy and ease of reading. US requests support from CODE on this. US lead: Angela Smithers **UPDATE**: Kali Kong, Stephanie Henning, and Angela Smithers will further develop this draft guidance as Stephanie prepares the French language version of the NRP.
  
 5. Management
 
-a. **Storing of github accounts**: Need way to include github user names in the NRP in a way that Administrators can see them but not the general public. This will help us reduce use of the excel database. **Status:** US has the list in excel, but has not put them into github. US requests assistance from CODE in finding the right location (given that they are ids) and updating the site accordingly. US lead: Kali Kong
+a. **Storing of github accounts**: Need way to include github user names in the NRP in a way that Administrators can see them but not the general public. This will help us reduce use of the excel database. **Status:** US has the list in excel, but has not put them into github. US requests assistance from CODE in finding the right location (given that they are ids) and updating the site accordingly. US lead: Kali Kong **UPDATE**: Phil Ashlock made a "team" group on our Github page as a way to quickly reference github accounts. Request that Phil show Angela how to create this/update this in the future, and for Angela to document this for our team so that others can use the same method.
 
-b. **Extract by indicator**: Need to be able to extract NRP indicators and data provider contact in various ways so that we can focus communications to particular users. For example, extract all red indicators without policy flags. **Status: **Not started. US added notes in github to indicate redlines, but does not have code to extract those indicators for output. US requests CODE lead on this with US team input. US lead: Kali Kong
+b. **Extract by indicator**: Need to be able to extract NRP indicators and data provider contact in various ways so that we can focus communications to particular users. For example, extract all red indicators without policy flags. **Status:** Not started. US added notes in github to indicate redlines, but does not have code to extract those indicators for output. US requests CODE lead on this with US team input. US lead: Kali Kong
 
-c. **Manage revision history for indicators**: Need to be able to record proposed revisions to indicators in a way that does not signal that the revisions are official (also way to reduce use of excel database). **Status:** Not started. US requests CODE lead on this with US team input. US lead: Kali Kong
+c. **Manage revision history for indicators**: Need to be able to record proposed revisions to indicators in a way that does not signal that the revisions are official (also way to reduce use of excel database). **Status:** **UPDATE**: Started. Angela and Stephanie have worked on the graphics; need assistance from Phil to link to date of update for the data/metadata. US lead: Angela Smithers and Kali Kong
