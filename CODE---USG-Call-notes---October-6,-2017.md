@@ -20,9 +20,10 @@ n/a
 n/a
 
 **5. Next Steps**
-> - [ ] CODE to invite UK ONS to join team & confirm OAS participation in bi-monthly calls, as well as availability for 10.30am EST
+> - [x] CODE to invite UK ONS to join team & confirm OAS participation in bi-monthly calls, as well as availability for 10.30am EST
 > - [ ] USG to follow up re: PEPFAR priority countries
 > - [ ] USG & CODE to schedule onboarding for developers when recruited
 > - [x] USG to update status of priorities - https://github.com/GSA/sdg-indicators/wiki/August-21-2017-Call-with-CODE:-NRP-Development-Priorities
 > - [x] USG to verify status of Francisco on the project. UPDATE: Francisco will continue to advise on SDMX matters.
-> - [ ] USG to provide any additional feedback on Tanzania platform. The source code with basic description can be found at [[https://github.com/tehamalab/dgs](https://github.com/tehamalab/dgs)] for the backend and [[https://github.com/WorldBank-Transport/dgs-dash](https://github.com/WorldBank-Transport/dgs-dash)] for the public facing frontend. The above repositories are copies (forks) of [[https://github.com/tehamalab/dgs](https://github.com/tehamalab/dgs)] and [[https://github.com/tehamalab/dgs-dash](https://github.com/tehamalab/dgs-dash)] 
+> - [ ] USG to provide any additional feedback on Tanzania platform: [http://sdg.datasetindex.com/](http://sdg.datasetindex.com/). 
+The source code with basic description can be found at [[https://github.com/tehamalab/dgs](https://github.com/tehamalab/dgs)] for the backend and [[https://github.com/WorldBank-Transport/dgs-dash](https://github.com/WorldBank-Transport/dgs-dash)] for the public facing frontend. The above repositories are copies (forks) of [[https://github.com/tehamalab/dgs](https://github.com/tehamalab/dgs)] and [[https://github.com/tehamalab/dgs-dash](https://github.com/tehamalab/dgs-dash)] 
