@@ -22,7 +22,7 @@ n/a
 **5. Next Steps**
 > - [x] CODE to invite UK ONS to join team & confirm OAS participation in bi-monthly calls, as well as availability for 10.30am EST
 > - [ ] USG to follow up re: PEPFAR priority countries
-> - [ ] USG & CODE to schedule onboarding for developers when recruited
+> - [x] USG & CODE to schedule onboarding for developers when recruited. UPDATE: call scheduled 10/18 to discuss onboarding.
 > - [x] USG to update status of priorities - https://github.com/GSA/sdg-indicators/wiki/August-21-2017-Call-with-CODE:-NRP-Development-Priorities
 > - [x] USG to verify status of Francisco on the project. UPDATE: Francisco will continue to advise on SDMX matters.
 > - [ ] USG to provide any additional feedback on Tanzania platform: [http://sdg.datasetindex.com/](http://sdg.datasetindex.com/). 
