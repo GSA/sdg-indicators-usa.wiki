@@ -22,7 +22,7 @@
 n/a
  
 **5. Next Steps**
-> - [ ] Laura to send calendar invite for call to plan developer onboarding process 
+> - [X] Laura to send calendar invite for call to plan developer onboarding process 
 > - [ ] Angela and Jenn to pull together additional resources useful for NRP onboarding
-> - [ ] UK SDG NRP Team to join next biweekly sync up call on 10/20
+> - [X] UK SDG NRP Team to join next biweekly sync up call on 10/20
 
