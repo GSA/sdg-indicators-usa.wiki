@@ -9,7 +9,7 @@ Laura met with various people at UNGA and announced the launch. Website: http://
 Not able to update splash page for accessibility given squarespace limitations but we will take these into consideration. CODE to consider Jekyll for full website
 
 > * TO DO
-> - [ ] CODE to invite Cecilia (OAS) to join USG calls
+> - [x] CODE to invite Cecilia (OAS) to join USG calls
 > - [x] CODE to consider using the SDG logo (on sdg.data.gov) for the full website
 
 **2. Previous Call Follow-Up**
@@ -31,7 +31,7 @@ Update on timeline: CODE is not bringing on a developer until October and so una
 Need to verify status of Francisco in the project. He can offer Spanish translations. 
 
 > * TO DO
->  - [ ] USG to update status / POC of NRP priorities https://github.com/GSA/sdg-indicators/wiki/August-21-2017-Call-with-CODE:-NRP-Development-Priorities
+>  - [x] USG to update status / POC of NRP priorities https://github.com/GSA/sdg-indicators/wiki/August-21-2017-Call-with-CODE:-NRP-Development-Priorities
 >  - [x] CODE added preferred skill for developer that speaks Spanish.
 
 **3. Upcoming events / conferences**
