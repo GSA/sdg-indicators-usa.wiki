@@ -12,9 +12,9 @@
 
 **UK**
 * Main production site is now https://sustainabledevelopment-uk.github.io/ - this would be the URL to add to any reference list/portals of existing NRPs
-* Went for the longer data format, which was more machine-readable. But the wider format may be more user friendly. Going forward, for countries who are evaluating different approaches (e.g. US/UK etc.), it is useful to explain why and how these platforms vary. We should be clear about what the features of each system are
+* Went for the longer data format, which was more machine-readable. But the wider format may be more human-readable. Going forward, for countries who are evaluating different approaches (e.g. US/UK etc.), it will be useful to explain why and how these platforms vary, and what the features of each system are
 * Putting out a publication out on November 9, on data acquisition and dissemination. Soft launch the platform by linking it to the publication. Two main issues being focused on: (1) Multiple measures in one indicator (2) How to navigate through disaggregations and visualize. Ann will share updates with the team, including new URL, when these are ready
-* Recruiting a new developer, expected in early 2018
+* Recruiting a new developer, expected to start in early 2018
  
 ### **2. Previous Call Follow-Up**
 * CODE has call scheduled with Tanzania team next week, still collecting feedback on website. 
