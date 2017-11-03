@@ -49,11 +49,11 @@ UK
 - [ ] Ann to share updates on new technical developments
 
 US 
-- [ ] Jenn to send a note proposing next steps for subnational work.
+- [x] Jenn to send a note proposing next steps for subnational work.
 - [ ] Jenn to look into US (vs UK) accessibility standards and share information with the UK team.
 - [ ] Stephanie to connect Esri contact with CODE
 
 CODE
-- [ ] Laura will email about a time to follow up on on-boarding/creating a work plan for development priorities
+- [x] Laura will email about a time to follow up on on-boarding/creating a work plan for development priorities
 - [ ] Audrey to share updates from Sierra Leone/GPSDD workshop & meetings
 - [ ] Laura to follow up w AfDB
