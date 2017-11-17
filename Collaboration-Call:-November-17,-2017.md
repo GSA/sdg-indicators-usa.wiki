@@ -1,7 +1,7 @@
 ### **1. Updates**
 
 **Sierra Leone**
-* Met with reps from Statistics Sierra Leone, Ministry of Information and Right to Access Information Commission to discuss their reporting on the SDGs, and how this fits in with their current efforts. 
+* Met with reps from Statistics Sierra Leone, Ministry of Information and Right to Access Information Commission to discuss their reporting on the SDGs, and how this fits in with their current efforts. They are exploring several approaches, and were interested in learning more about the open source platforms. 
 * Followed up with links to the platforms, code, and training materials as they explore the open-source option
 
 **UNSD conference (Jan 2018)**
