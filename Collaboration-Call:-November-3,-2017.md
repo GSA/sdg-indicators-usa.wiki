@@ -46,7 +46,7 @@ n/a
 ### **5. Next Steps**
 UK 
 - [ ] Ann to share updates on meetings with Esri
-- [ ] Ann to share updates on new technical developments
+- [x] Ann to share updates on new technical developments
 
 US 
 - [x] Jenn to send a note proposing next steps for subnational work.
@@ -55,5 +55,5 @@ US
 
 CODE
 - [x] Laura will email about a time to follow up on on-boarding/creating a work plan for development priorities
-- [ ] Audrey to share updates from Sierra Leone/GPSDD workshop & meetings
+- [x] Audrey to share updates from Sierra Leone/GPSDD workshop & meetings
 - [ ] Laura to follow up w AfDB
