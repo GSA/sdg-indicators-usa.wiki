@@ -1,14 +1,14 @@
 ### **1. Updates**
 
 **Sierra Leone**
-* Met with reps from Statistics Sierra Leone, Ministry of Information and Right to Access Information Commission to discuss their reporting on the SDGs, and how this fits in with their current efforts. They are exploring several approaches, and were interested in learning more about the open source platforms. 
+* Met with representatives from Statistics Sierra Leone, Ministry of Information and Right to Access Information Commission to discuss their reporting on the SDGs, and how this fits in with their current efforts. They are exploring several approaches, and were interested in learning more about the open source platforms. 
 * Followed up with links to the platforms, code, and training materials as they explore the open-source option
 
 **UNSD conference (Jan 2018)**
 * Focus is on country experiences with SDG national reporting platforms. CODE has a call with UNSD next week. The outputs from the conference will inform upcoming work with CODE’s SDG NRP initiative. 
 
 **UNECA/AU NSOs conference (Dec 2017)**
-* Follow up call next week to determine if present at the conference. If we present, it would be great to get feedback on the presentation
+* Follow up call next week to determine if CODE presents at the conference. If CODE presents, it would be great to get feedback on the presentation
 
 **Upcoming calls**
 * Tanzania: to follow up on their developments and give feedback on prototype
