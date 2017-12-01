@@ -19,7 +19,7 @@
 * Recruiting developer in 2018 to support countries set up open-source NRPs.
 
 **Recent NRP developments - US**
-* Early discussions with Esri as well, hoping the US can join the pilot group too. Esri and UNSD have worked out agreement to use arcgis or arcview for free by countries for countries using it for SDG reporting. Need to follow up to see how this could be integrated into open source environment
+* Early discussions with Esri as well, hoping the US can join the pilot group too (includes also Mexico, Philippines, Ireland). Esri and UNSD have worked out agreement to use arcgis or arcview for free for countries using it for SDG reporting. Need to follow up to see how this could be integrated into open source environment
 * Focusing on completing the next data call, especially Tier 1 and 2 indicators for which there aren’t published statistics
 
 **Recent NRP developments - CODE**
