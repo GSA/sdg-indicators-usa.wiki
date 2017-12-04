@@ -15,7 +15,7 @@
 **Recent NRP developments - UK**
 * Added more functionalities that will be live in next few days, including: changed structure of pages to display both data and metadata more visibly, added high contrast version created for accessibility
 * Exploring creating a video showing to be hosted on the website and show off its key features
-* Met with Esri UK on how it could be used for SDG reporting, and may be joining pilot group that includes also Brazil Colombia Morocco, Palestine, Tanzania and possibly Canada.  
+* Met with Esri UK on how it could be used for SDG reporting, and in the second phase of joining the pilot group that includes also Brazil Colombia Morocco, Palestine, Tanzania and possibly Canada.  
 * Recruiting developer in 2018 to support countries set up open-source NRPs.
 
 **Recent NRP developments - US**
