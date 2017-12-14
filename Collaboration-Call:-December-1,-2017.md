@@ -36,6 +36,6 @@
 * UK team unable to join Dec 14 call
 
 ## **5. Next Steps**
-- [ ] Audrey to send flyer sent to UNECA, and information about the webinars as soon as confirmed
+- [x] Audrey to send flyer sent to UNECA, and information about the webinars as soon as confirmed
 - [ ] Jenn to connect Matthias, Phil, and Brock re: SDMX
-- [ ] Ann to share updates on new UK NRP functionalities, and Esri discussions
+- [x] Ann to share updates on new UK NRP functionalities, and Esri discussions
