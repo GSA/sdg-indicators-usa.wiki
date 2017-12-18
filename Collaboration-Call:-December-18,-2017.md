@@ -21,10 +21,10 @@
 ## **3. Upcoming events/conferences**
 **UNSD conference (January)**
 * Ann attending from UK, Laura and Audrey from CODE
-* Ghana keen to attend but haven’t received invitation
+* Ghana keen to attend but GSS haven’t received invitation
 
 **GPSDD Conference in Bristol (March)**
-* Greg is on processes team and will be integrating the NRP work 
+* Greg is on the processes team and will be integrating the NRP work 
 
 ## **4. Logistics**
 * No call Dec 29, next call Jan 5, 2018 at 9am EST.
