@@ -10,10 +10,10 @@
 **UK NRP developments - UK**
 * New developer starting Feb/March in digital publishing team
 * Looking into creating a web service to add data
-* Also looking into sdmx and how to pass on data to the UN agencies
+* Also looking into SDMX and how to pass on data to the UN agencies - keen to learn from any developments US team take forward re SDMX
 
 **Esri**
-* UK in phase 2, going to take handful of indicators, incl. One economic and environmental and to try see how it interfaces with the existing platform (but not recreating entire website in Esri)
+* UK in phase 2, going to take handful of indicators, incl. one economic, one environmental and one social, and to try see how it interfaces with the existing platform (but not recreating entire website in Esri)
 * Subnational modules are not an option and the service is not free (a key requirement for the platform is open sources) 
 
 ## **2. Previous call follow up**
