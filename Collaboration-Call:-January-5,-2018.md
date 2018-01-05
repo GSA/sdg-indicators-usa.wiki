@@ -1,6 +1,6 @@
 ## **1. Updates**
 **CODE developments (priorities, github issues, next steps)**
-* Will be working on developing a subnational prototype using data from EPA over enxt few weeks
+* Will be working on developing a subnational prototype using data from EPA over the next few weeks
 * Currently developing the directory of resources for the Initiative’s full website, and will share the prototype with the team for feedback before launch
 
 
@@ -10,6 +10,7 @@
 * Will focusing later on automating process for updating an indicator
 
 **UK NRP developments - UK**
+* Matthew Steel has joined the team as a developer
 * No new developments over the holidays
 
 ## **2. Previous call follow up**
@@ -23,7 +24,7 @@
 * CODE and Greg are on the Processes track, topics for sessions are still being finalized. We’ve suggested two sessions related to SDG reporting, including one on open source solutions
 
 ## **4. Logistics**
-* Discuss additional participation in these sync-up calls at the UNSD conference
+* Discuss additional participation in these sync-up calls at the UNSD conference (specifically Mexico and Ghana) i
 
 ## **5. Next Steps**
 - [ ] CODE to share updates on conferences when new info arises
