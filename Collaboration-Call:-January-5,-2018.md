@@ -20,7 +20,7 @@
 * UNSD will be sending info within next week for speakers
 
 **GPSDD Conference in Bristol (March)**
-* CODE and Greg are on the Processes track 
+* CODE and Greg are on the Processes track, topics for sessions are still being finalized. We’ve suggested two sessions related to SDG reporting, including one on open source solutions
 
 ## **4. Logistics**
 * Discuss additional participation in these sync-up calls at the UNSD conference
