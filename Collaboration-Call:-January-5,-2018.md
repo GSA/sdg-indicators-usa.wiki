@@ -1,7 +1,8 @@
 ## **1. Updates**
 **CODE developments (priorities, github issues, next steps)**
-* Call yesterday to move forward on subnational: on our end we’ll work on developing a prototype using data from EPA
-* Will share prototype of our upcoming website with the team for feedback before 
+* Will be working on developing a subnational prototype using data from EPA over enxt few weeks
+* Currently developing the directory of resources for the Initiative’s full website, and will share the prototype with the team for feedback before launch
+
 
 **US NRP developments - US**
 * No new developments
@@ -9,7 +10,7 @@
 * Will focusing later on automating process for updating an indicator
 
 **UK NRP developments - UK**
-* No new developments whilst on holiday
+* No new developments over the holidays
 
 ## **2. Previous call follow up**
 
