@@ -10,7 +10,7 @@
 * Will focusing later on automating process for updating an indicator
 
 **UK NRP developments - UK**
-* Matthew Steel has joined the team as a developer
+* Matthew Steel has joined the team as Head of Data Acquisition and Dissemination
 * No new developments over the holidays
 
 ## **2. Previous call follow up**
