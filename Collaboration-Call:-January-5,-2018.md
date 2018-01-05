@@ -24,7 +24,7 @@
 * CODE and Greg are on the Processes track, topics for sessions are still being finalized. We’ve suggested two sessions related to SDG reporting, including one on open source solutions
 
 ## **4. Logistics**
-* Discuss additional participation in these sync-up calls at the UNSD conference (specifically Mexico and Ghana) i
+* Discuss additional participation in these sync-up calls at the UNSD conference (specifically Mexico and Ghana)
 
 ## **5. Next Steps**
 - [ ] CODE to share updates on conferences when new info arises
