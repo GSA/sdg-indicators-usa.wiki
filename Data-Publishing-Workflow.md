@@ -5,7 +5,7 @@ For doing day to day updates from data providers, it's mostly a matter of you ke
 
 Be sure to click on each one and review all the changes that have been made. Ideally you would be able to test these changes on a separate copy of the website before approving, but since this process only lets them appear on the staging site, it's not the end of the world if something isn't perfect. Once you've reviewed the changes and everything looks good, you can click the big green button that says "Merge pull request" and after a few minutes you should be able to view those changes live on the staging site at http://gsa.github.io/sdg-indicators/
 
-You should be sure to check to make sure the the changes appear on the staging site as expected and that nothing was broken in the process. If anything does not appear as expected you will want to revert that change and make the correction before merging in again. 
+You should be sure to check to make sure that the changes appear on the staging site as expected and that nothing was broken in the process. If anything does not appear as expected you will want to revert that change and make the correction before merging in again. 
 
 # To Publish from the Staging Site to Production Site
 
