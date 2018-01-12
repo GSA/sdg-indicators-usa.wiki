@@ -1,6 +1,6 @@
 # Subnational NRP - notes round-up
 
-## _UPDATED: January 10, 2018_
+#### _UPDATED: January 10, 2018_
 
 ## Discussions in Github
 
