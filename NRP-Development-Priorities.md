@@ -5,12 +5,12 @@ _**UPDATED January 5, 2017**_
 a. **Forking guide:** 
 * **POC**: Angela Smithers, Brock Fanning
 * **Status:** CODE updated READ.me file for forking guidance.
-* **Next steps:** USG to review and edit to make less technical. 
+* **Next steps:** CODE to break it up and move into the WIKI as technical/non-technical sections. 
 
 b. **Database Linking**: 
 * **POC**: Brock Fanning
-* **Status:** Not developed.
-* **Next steps:** CODE to develop blank functions with documentation to enable linking to a database outside of Github and generating the viz and tables.  
+* **Status:** Not developed, postponed until other development decisions are final.
+* **Next steps:** Once requirements are final, CODE to develop blank functions with documentation to enable linking to a database outside of Github and generating the viz and tables.  
 
 c. **Instructions for bulk updates to indicators**:  
 * **POC:** Angela Smithers, Brock Fanning
@@ -24,7 +24,7 @@ d. **Automating the process for indicator status updates**
 
 e. **Incorporating subnational estimates and subnational indicators**: 
 * **POC**: Angela Smithers 
-*  See subnational reporting wiki page
+*  See [[Subnational notes and status]] wiki page
 
 ### 2. Transparency
 
@@ -34,9 +34,9 @@ a. **Data Dictionary:**
 * **Next steps:** HOLD for now. 
 
 b. **Varname specifications**. 
-* **POC**: Kali Kong
-* **Status:** US prepared very early draft. Use the upcoming data call to align variable naming conventions. 
-* **Next steps:** Kali to propose some minimum specifications that 1) point to a particular indicator (needing 6 characters for that), 2) no uppercase letters, and 3) no special characters. 
+* **POC**: Brock Fanning, Kali Kong
+* **Status:** US prepared very early draft, but CODE-proposed wide-to-tidy system would impact variable naming. Postponed until wide-to-tidy proposal is reviewed and/or implemented.
+* **Next steps:** Once requirements are final, Kali to propose naming convention (during a data call) that meets requirements.
  
 ### 3. Data flows
 
@@ -74,5 +74,3 @@ c. **Manage revision history for indicators**:
 * **POC**: Angela Smithers and Kali Kong
 * **Status:** Started. Angela and Stephanie have worked on the graphics; need assistance from Phil to link to date of update for the data/metadata. Need to be able to record proposed revisions to indicators in a way that does not signal that the revisions are official (also way to reduce use of excel database). 
 * **Next steps:** HOLD for now. 
-
-
