@@ -6,6 +6,8 @@
 
 [[NRP Development Priorities]]
 
+[[Subnational notes and status]]
+
 # Documentation
 
 [[Data Publishing Workflow]]
