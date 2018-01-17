@@ -24,9 +24,11 @@
 *   [ESRI](https://www.esri.com/en-us/home)
     *   An international supplier of geographic information system (GIS) software, web GIS and geodatabase management applications. They produce the software 'ArcGIS Desktop', and are members of the Global Partnership for Sustainable Development Data.
     *   Status: ??
+    *   POC: Gregory Scott
 *   [EnviroAtlas](https://www.epa.gov/enviroatlas)
     *   Created by the EPA, EnviroAtlas is a web-based tool that combines maps, analysis tools, and interpretive information on ecosystem services.
     *   Status: Call scheduled to discuss using EPA data to develop initial mock-up
+    *   POC: Ferdouz Cochran
 *   [GeoNode](http://geonode.org/)
     *   Probably the most well established geospatial data collaboration platform that's built around open standards and open source is GeoNode and it is used by the US State Department, UN, EU, World Bank, etc - [http://geonode.org/gallery/](http://geonode.org/gallery/)
     *   Status: not contacted yet
