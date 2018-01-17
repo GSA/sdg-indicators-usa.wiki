@@ -51,3 +51,9 @@
     *   [D3.js](https://d3js.org/) is a vector-based, general-purpose data visualization library. Here is a [choropleth example](https://bl.ocks.org/mbostock/raw/4060606/). Worth noting: D3 is a very popular data-vis library with a strong following, and is the subject of many courses/tutorials/books.
 *   [Leaflet](http://leafletjs.com/)
     *   [Leaflet](http://leafletjs.com/) is a tile-based, lightweight mapping library. Here is a [choropleth example](http://leafletjs.com/examples/choropleth/example.html). Worth noting: the [Tanzania](http://sdg.datasetindex.com/indicators/28/proportion-of-births-attended-by-skilled-health-pe) and [Mexico](http://agenda2030.mx/indicadores.html?objetivo=2.&meta=ODS00200005&indicador=118&codigo=NEM%20%C2%A0&obj=ODS0020) NRPs both use Leaflet.
+
+## Mini proofs-of-concept
+
+### Indicator 8-1-1: Annual growth rate of real GDP per capita
+
+* [Open source approach using D3](http://brock.tips/sdg-indicators/8-1-1/) (click the "Map" tab)
