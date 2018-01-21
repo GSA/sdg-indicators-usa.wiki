@@ -54,6 +54,13 @@
 
 ## Mini proofs-of-concept
 
-### Indicator 8-1-1: Annual growth rate of real GDP per capita
-
-* [Open source approach using D3](http://brock.tips/sdg-indicators/8-1-1/) (click the "Map" tab)
+* Indicator 1.2.1 - Proportion of population living below the national poverty line, by sex and age
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/1-2-1/) (click the "Map" tab)
+* Indicator 3.3.1 - Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/3-3-1/) (click the "Map" tab)
+* Indicator 5.5.2 - Proportion of women in managerial positions
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/5-5-2/) (click the "Map" tab)
+* Indicator 7.2.1 - Renewable energy share in the total final energy consumption
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/7-2-1/) (click the "Map" tab)
+* Indicator 8.1.1 - Annual growth rate of real GDP per capita
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/8-1-1/) (click the "Map" tab)
