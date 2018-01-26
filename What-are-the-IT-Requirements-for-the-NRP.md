@@ -1,5 +1,3 @@
-## What are the IT Requirements for the NRP?
-
 For developers, the only software requirement is to install Git on your personal computer. We recommend installing Ruby also so that you can test your NRP website locally. Data managers and data providers do not require software beyond a web browser (we find Chrome works best). More advanced users will want to install Git locally as well.
 
 ### Specific Backend IT Requirements:
