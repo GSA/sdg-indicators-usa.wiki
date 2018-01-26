@@ -2,7 +2,7 @@ There are four basic steps.
 
 ### A) Start with GitHub.
 
-1. Create a GitHub account. Go to github.com and create an account.
+1. Go to github.com and create an account.
 2. Learn the basics of GitHub. Try this [introductory webinar](https://www.youtube.com/watch?v=uNa9GOtM6NE) and these [resources](https://www.digitalgov.gov/2014/06/11/the-api-briefing-quick-guide-to-using-github-fdas-openfda-research-project/).
 3. Set up your GitHub organization and identify relevant users of your IT team. [Register](https://help.github.com/articles/creating-a-new-organization-from-scratch/) your organization with GitHub if not already registered. IT team members should set up their own GitHub accounts.
 
