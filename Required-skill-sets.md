@@ -4,7 +4,7 @@ For developers, the only software requirement is to install Git on your personal
 
 ### Specific Backend IT Requirements:
 
-* [GitHub](https://github.com/): Use the website GitHub.com or [install GitHub](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/#platform-mac) software.
+* [GitHub](https://github.com/): Use the website GitHub.com or [install GitHub](https://desktop.github.com/) software.
 * [Jekyll](http://jekyllbootstrap.com/): Use Jekyll to construct your webpage on GitHub. It uses the coding language [Ruby](https://www.ruby-lang.org/en/downloads/).
 * [Prose.io](http://prose.io/): Use Prose.io to create, edit, delete, and save your content directly on GitHub.
 
