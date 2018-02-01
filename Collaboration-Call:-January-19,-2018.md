@@ -35,6 +35,6 @@
 ## **5. Next Steps**
 - [ ] Phil to share SDMX updates
 - [x] Kali to send additional data for subnational visualizations & Brock to include in prototyping
-- [x] Kali to share talking points to use at the UNSD conference
+- [ ] Kali to share talking points to use at the UNSD conference
 - [x] CODE to connect with the UNECE task force in NY
 
