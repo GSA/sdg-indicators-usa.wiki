@@ -56,6 +56,8 @@
 
 * Indicator 1.2.1 - Proportion of population living below the national poverty line, by sex and age
     * [Open source approach using D3](http://brock.tips/sdg-indicators/1-2-1/) (click the "Map" tab)
+* Indicator 2.1.2 - Prevalence of moderate or severe food insecurity in the population, based on the Food Insecurity Experience Scale (FIES)
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/2-1-2/) (click the "Map" tab)
 * Indicator 3.3.1 - Number of new HIV infections per 1,000 uninfected population, by sex, age and key populations
     * [Open source approach using D3](http://brock.tips/sdg-indicators/3-3-1/) (click the "Map" tab)
 * Indicator 5.5.2 - Proportion of women in managerial positions
