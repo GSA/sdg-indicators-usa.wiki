@@ -66,3 +66,5 @@
     * [Open source approach using D3](http://brock.tips/sdg-indicators/7-2-1/) (click the "Map" tab)
 * Indicator 8.1.1 - Annual growth rate of real GDP per capita
     * [Open source approach using D3](http://brock.tips/sdg-indicators/8-1-1/) (click the "Map" tab)
+* Indicator 8.5.2 - Unemployment rate, by sex, age and persons with disabilities
+    * [Open source approach using D3](http://brock.tips/sdg-indicators/8-5-2/) (click the "Map" tab)
