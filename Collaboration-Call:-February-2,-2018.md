@@ -11,7 +11,7 @@
 * Going to explore obtaining and visualizing lower level geographic data
 * Recruiting in-house developer currently
 
-**US NRP developments - US**
+**US NRP developments**
 * In conversations with GPSDD and new countries to join the partnership, in particular countries in Eastern and Southern Africa. In conversations with Rwanda, Uganda, Malawi.
 * Looking into additional subnational indicators for Brock to develop subnational visualizations. 
 * Looking into Orlando as a city interested in subnational reporting
@@ -38,8 +38,8 @@ Three sessions of interest:
 * Starting a new call format, with updates sent beforehand
 
 ## **5. Next Steps**
-- [ ] Ann and Phil to connect re: new UK developer
-- [ ] Kali to write up list of subnational data and indicators available for visualizations
-- [ ] Ann to find out more about WDF participation
+- [x] Ann and Phil to connect re: new UK developer
+- [x] Kali to write up list of subnational data and indicators available for visualizations
+- [x] Ann to find out more about WDF participation
 - [ ] Greg to find out more about DataFest sessions and share with the group
-- [ ] Laura to provide update on SDG compacts meetings
+- [x] Laura to provide update on SDG compacts meetings
