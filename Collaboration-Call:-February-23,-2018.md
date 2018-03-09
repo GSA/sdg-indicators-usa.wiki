@@ -37,4 +37,4 @@ Three sessions of interest:
 
 ## **5. Next Steps**
 - [ ] Discuss engagement with additional countries (Mexico, Germany) during next sync-up call 
-- [ ] CODE to update on subnational reporting conversations with Stanford
+- [X] CODE to update on subnational reporting conversations with Stanford
