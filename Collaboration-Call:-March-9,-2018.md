@@ -31,8 +31,8 @@
 ## **4. Logistics**
 
 ## **5. Next Steps**
-- [ ] UK team: Set up call to discuss longer term technical priorities for developments with Brock and Phil
+- [x] UK team: Set up call to discuss longer term technical priorities for developments with Brock and Phil
 - [ ] UK to share work being done on data gaps and improving metadata
-- [ ] CODE to share SDG National Reporting Initiative website with the group
-- [ ] CODE to send details about DataFest session to Ann and Matt early next week
+- [x] CODE to share SDG National Reporting Initiative website with the group
+- [x] CODE to send details about DataFest session to Ann and Matt early next week
 
