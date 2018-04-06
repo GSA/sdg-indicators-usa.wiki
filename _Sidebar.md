@@ -1,6 +1,6 @@
 # Collaboration Calls
 
-[Latest Meeting Notes](https://github.com/GSA/sdg-indicators/wiki/Collaboration-Call:-March-9,-2018)
+[Latest Meeting Notes](https://github.com/GSA/sdg-indicators/wiki/Collaboration-Call:-April-6,-2018)
 
 [[Archives]]
 
