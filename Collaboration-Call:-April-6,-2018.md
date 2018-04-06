@@ -18,7 +18,7 @@
 * Tanzania - expressed interest after DataFest
 * Germany - expressed interest a few months ago, no update since
 * Jamaica - exploring cloning the US platform 
-
+* San Jose - in conversations with Stanford to develop a local platform
 
 ## **2. Upcoming events/conferences**
 **UNECE Workshop & Expert Meeting in Geneva (Apr 16-19, 2018)**
