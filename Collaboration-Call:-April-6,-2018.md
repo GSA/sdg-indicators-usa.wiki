@@ -7,10 +7,9 @@
 * Developed new ‘clone your own NRP’ guidance : https://github.com/datasciencecampus/sdg-indicators/wiki/Clone-your-own%21-Comprehensive-step-by-step-instructions-%28Windows%29
 
 **CODE team**
-* Merged into the US platform: Proof of concept for getting data from a CKAN data source instead of a csv file
+* Merged into the US platform: Proof-of-concept for using CKAN as a data source at runtime instead of csv files - https://gsa.github.io/sdg-indicators/4-2-2-ckan/
 * Tweaks to subnational visualizations to display borders more clearly
 * Continued development: User validation using CircleCI, as well as validation of data fields. 
-* In discussion in Github: Evaluate data editing workflow improvements. Investigate possible improvements to Prose.io, or potentially another project such as JKAN.io. Github issue: https://github.com/GSA/sdg-indicators/issues/891
 
 **Country/subnational Interest in Cloning an NRP**
 * Ghana - cloned the platform at the DataFest, and in process of adding baseline data in advance of baseline report
