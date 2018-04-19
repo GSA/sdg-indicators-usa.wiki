@@ -4,8 +4,6 @@
 
 [[Archives]]
 
-[[NRP Development Priorities]]
-
 [[Subnational notes and status]]
 
 # Documentation
