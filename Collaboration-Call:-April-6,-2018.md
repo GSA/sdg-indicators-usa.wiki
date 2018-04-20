@@ -1,29 +1,39 @@
 ## **1. Technical Updates**
 
 **UK team**
-* In the last stages of hiring a new developer to work specifically on the SDGs
-* Developing geospatial visualizations, these are currently on the staging website but will soon be made public
-* Hosted partners (incl. Rwanda and Ghana) during the DataFest at ONS to learn more about the NRP and clone the website. See blogpost here: https://blog.ons.gov.uk/2018/03/29/shining-a-light-how-were-developing-ways-to-measure-global-development/
-* Developed new ‘clone your own NRP’ guidance : https://github.com/datasciencecampus/sdg-indicators/wiki/Clone-your-own%21-Comprehensive-step-by-step-instructions-%28Windows%29
+
+* Still recruiting developer
+* Now have mapping tool available for two indicators 3.9.1 and 4.2.1, scoping work to expand - available now on the live site
+* Search functionality has been improved to allow both keywords and the UK indicator description to be searched alongside the global indicator itself
+* 55% global indicators now available
+* Starting to draft a self-assessment against the UN guidelines and principles for national reporting and dissemination platforms
+* Held planning workshop to decide focus of next developments. A key piece of work will be splitting the data side of the repository from the web presentation. This will help with workflow (easier to push data live while still have code developments in progress) plus should streamline process for copying our platform and taking on updates to it. Other developments will include expanding mapping functionality to support further boundary definitions and enabling customisation of x-axis.
 
 **CODE team**
-* Merged into the US platform: Proof-of-concept for using CKAN as a data source at runtime instead of csv files - https://gsa.github.io/sdg-indicators/4-2-2-ckan/
-* Tweaks to subnational visualizations to display borders more clearly
-* Continued development: User validation using CircleCI, as well as validation of data fields. 
 
-**Country/subnational Interest in Cloning an NRP**
-* Ghana - cloned the platform at the DataFest, and in process of adding baseline data in advance of baseline report
-* Rwanda - expressed interest after DataFest
-* Bristol - expressed interest in adapting the NRP for local reporting
-* Tanzania - expressed interest after DataFest
-* Germany - expressed interest a few months ago, no update since
-* Jamaica - exploring cloning the US platform 
-* San Jose - in conversations with Stanford to develop a local platform
+* Investigating Carto as part of a subnational solution
+* Decoupling the platform from the data: proof-of-concept of providing the platform as a “Jekyll theme”, which allows countries to override files while still pulling in ongoing improvements/fixes
+* Working on CircleCI integration for builds, to allow for future improvements like: tabular data packages, SDMX, and data format pre-processing (wide to tidy, etc.)
+* US platform pull-requests that need to be run past Kali:
+    * Validation of date_metadata_updated format (pull request 902)
+    * Validation of Github users (pull request 898)
+
+**Country/subnational interest in cloning the NRP**
+
+* Ghana - no new update
+* Rwanda - There will be a visit from Rwanda to ONS Newport in May. As part of this visit, ONS hopes to facilitate a ‘clone your own’ session where we fork a version of the NRP for Rwanda as they did for Ghana recently.
+* Bristol - no new update
+* Tanzania - no new update
+* Germany - Positive update from Germany on the back of the UNECE expert meeting. Sounds like they are still interested in open source approach but are awaiting senior sign-off.
+* Jamaica - no new update
+* San Jose - will be using open-source approach based on NRP
 
 ## **2. Upcoming events/conferences**
-**UNECE Workshop & Expert Meeting in Geneva (Apr 16-19, 2018)**
-* UK (Jo Evans) and US (Phil) attending; CODE (Laura and Audrey) attending the Workshop only 
-* UK is also contributing a chapter for country guidance being developed by UNECE, as well as a UK case study
 
-## **3. Next Steps**
-- [ ] CODE to set up a call for NRP development for late April
+* UNDP meeting in Beirut as part of Arab Development Portal bringing 14 countries together. UK team will be presenting there. UNDP is very supportive of open-source solutions.
+
+## **3. Next steps**
+
+* [ ] CODE to set up call with Eduardo (UNSD)/Edgardo (ILO) re: SDMX. Topics includes:
+    * Reasons and motivations for implementing SDMX output in the platform
+    * How everything with the DSD (data structure definition) will be done, and metadata.
