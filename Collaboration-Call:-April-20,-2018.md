@@ -1,4 +1,4 @@
-### 1. Technical Updates
+## **1. Technical Updates**
 
 **UK team**
 
@@ -28,11 +28,11 @@
 * Jamaica - no new update
 * San Jose - will be using open-source approach based on NRP
 
-### 2. Upcoming events/conferences
+## **2. Upcoming events/conferences**
 
 * UNDP meeting in Beirut as part of Arab Development Portal bringing 14 countries together. UK team will be presenting there. UNDP is very supportive of open-source solutions.
 
-### 3. Next steps
+## **3. Next steps**
 
 * [ ] CODE to set up call with Eduardo (UNSD)/Edgardo (ILO) re: SDMX. Topics includes:
     * Reasons and motivations for implementing SDMX output in the platform
