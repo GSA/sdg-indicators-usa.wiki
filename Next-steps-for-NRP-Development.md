@@ -1,5 +1,3 @@
-# Proposed next steps for the US SDG National Reporting Platform	
-											
 ## Short term foundational tasks
 These tasks are prerequisites for, or may facilitate, more specific tasks below.
 
