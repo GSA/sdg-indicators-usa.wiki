@@ -1,5 +1,6 @@
 ## Collaboration Call Archives
 
+- [[Collaboration Call: June 1, 2018]]
 - [[Collaboration Call: May 18, 2018]]
 - [[Collaboration Call: May 4, 2018]]
 - [[Collaboration Call: April 20, 2018]]
