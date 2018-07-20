@@ -4,7 +4,7 @@
 
 1. On our staging site, we have an example of embedding a map into the tool – see 3.a.1 https://onsdigital.github.io/sdg-indicators/3-a-1/ . This is currently controlled by adding the link to raw metadata (it’s not a field in prose at the moment). This approach could be used for embedding maps developed in various software.
 1. We are exploring options for providing maps, including a MapBuilder tool developed within the ONS Digital Publishing team.
-1. We are currently undergoing an internal review of how well we meet the UK Government Digital Service Standards which includes a technical review. We will share any relevant recommendations.
+1. We are currently undergoing an internal review of how well we meet the [UK Government Digital Service Standards](https://www.gov.uk/service-manual/service-standard) which includes a technical review. We will share any relevant recommendations.
 1. We have been developing a way of automating the bulk loading of metadata using Python scripts – happy to share such resources. Alongside of this work, we’re also reviewing where/how store some of the metadata information.
 1. Martin our developer has resigned so we have restarted recruitment and are exploring how resource development in the short-term.
 
@@ -20,7 +20,7 @@
 1. Brock: working on a quick training between wide and tiny data formats. Would like to talk to data providers. Does the US or UK know of any data providers or power users?
     1. Ann: they don’t have people outside of the department supplying data, at the moment, but they could have a chat with someone on the team. On  the US side, Kali may be able to tell about someone.
     1. Phil went through this process with the department of education, possibly Tom. Kali will be going there for a seminar with Jen Park and can check in.
-1. Brock working on multilingual functionality on the UK platform. He has a proof of concept ready for feedback here. The question he had was about whether or not the URLs will be translated. Could have some effects on the implementation and the language switcher. Right now, all of the URLs are the same except for a short prefix (“es”, “fr”, etc).
+1. Brock working on multilingual functionality on the UK platform. He has a proof of concept ready for feedback [here](http://brock.tips/sdg-indicators-1/). The question he had was about whether or not the URLs will be translated. Could have some effects on the implementation and the language switcher. Right now, all of the URLs are the same except for a short prefix (“es”, “fr”, etc).
 1. Working on a bug that he found with internet explorer. Has a Javascript polyfill that he thinks has fixed it.
 1. Needs to migrate the US metadata keys to match what the UK platform expects. This could be an opportunity to revisit the keys and standardize them. UK has been trying to streamline them, like trying to identify which data are proxy indicators.
 
