@@ -23,7 +23,7 @@
     * Joined-up Data Standards project is a tool by Development Initiatives, in collaboration with Publish What you Fund and supported by the Omidyar Network. The purpose of the project is to: explore how data published to competing standards can be made usable, and how development data standards can be designed, improved and governed to enable greater interoperability. They wrote a [paper](http://juds.joinedupdata.org/wp-content/uploads/2016/02/JUDS-DP1.pdf) about this on the mapping the MDGs to the SDGs and mapping trusted indicators and sources of data to the SDGs.
     * The Joined-up Data Standards project [website](http://joinedupdata.org/en/?clang=) has a tool for mapping indicators to different global initiatives (including the SDGs). They use a Simple Knowledge Organisation System (SKOS) to provide the structure to defining non-exact relationships such as ‘broader’, ‘narrower’, ‘close’ and ‘related’ matches between concepts (definitions) across taxonomies (standards). Looks like a great resource for other countries trying to modify MDG platforms and comply with multiple reporting requirements for different initiatives.
 
-**2. Country/subnational interest in cloning the NRP**
+**Country/subnational interest in cloning the NRP**
 
 1. Armenia 
     * They prefer someone to visit in the fall
