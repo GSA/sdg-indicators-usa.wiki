@@ -2,7 +2,7 @@
 
 **UK team**
 
-1. Lots of people have been on leave but they have been working on the maps 
+1. Lots of people have been on leave, but work on the maps is going forward 
 1. Working on finding a way to build that into the platform with their limited developers resources
 1. Looking it changing the reporting status aspect to be more about meeting reporting goals.
 1. Expanding the range of advertising for a new developer. But will probably be two weeks at least  until they find someone.
