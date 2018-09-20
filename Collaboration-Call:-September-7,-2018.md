@@ -4,7 +4,7 @@
 
 1. Lots of people have been on leave, but work on the maps is going forward 
 1. Working on finding a way to build that into the platform with their limited developers resources
-1. Looking it changing the reporting status aspect to be more about meeting reporting goals.
+1. Looking at changing the reporting status aspect to be more about meeting reporting goals.
 1. Expanding the range of advertising for a new developer. But will probably be two weeks at least  until they find someone.
 1. Restructuring so Matt is solely focused on the data and Chris will be working on the tool with Ann.
 1. Chris has some experience and knowledge of GitHub that will be helpful. Chris has been working  on the map 
