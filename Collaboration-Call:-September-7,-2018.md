@@ -12,7 +12,7 @@
 
 **US team**
 
-1. Went to DrupalCon and saw some mapping  tools there. Can’t share the presentation but will share the links for the API. 
+1. Angela went to DrupalCon and saw some mapping  tools there. Can’t share the presentation but will share the links for the API. 
 1. Kali asked to check in on the French version. Brock will come up with the spreadsheet of URLs for people to work on. 
 1. Jen likes the proof of concept.
 
