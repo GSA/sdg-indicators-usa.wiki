@@ -11,7 +11,13 @@ The [Open SDG docs on data column headings](https://open-sdg.readthedocs.io/en/l
     | my_total | My total    |
     | sex      | Female/Male |
 * The first column heading should be `year`.
-* The main column (aka, the "headline") should be identical to what is in the metadata field "indicator_variable".
+* The main column (aka, the "headline") should be identical to what is in the metadata field "indicator_variable". For example, if the data column headings are:
+
+    `year,national_average`
+
+    Then the metadata for the indicator should include this line:
+
+    `indicator_variable: national_average`
 * Columns that represent some category of disaggregation should follow the pattern: `category:value`. Here is an example column heading row:
 
     `year,total,sex:male,sex:female`
