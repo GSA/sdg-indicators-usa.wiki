@@ -6,10 +6,10 @@ The [Open SDG docs on data column headings](https://open-sdg.readthedocs.io/en/l
 
 * All column headings should be lowercase and contain only letters, numbers, and/or underscores (as well as the pipe - `|` - as described below). Spaces or any other special characters are not allowed. For example:
 
-    | Good     | Bad         |
-    |----------|-------------|
-    | my_total | My total    |
-    | sex      | Female/Male |
+    | Good        | Bad         |
+    |-------------|-------------|
+    | my_total    | My total    |
+    | female_male | Female/Male |
 * The first column heading should be `year`.
 * The main column (aka, the "headline") should be identical to what is in the metadata field "indicator_variable". For example, if the data column headings are:
 
