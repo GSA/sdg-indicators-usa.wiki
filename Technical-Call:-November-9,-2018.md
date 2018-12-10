@@ -1,14 +1,14 @@
-## 1. Testing the shared platform
+## Testing the shared platform
 * UK had encountered issues with wider team accessing sandpit so this impacted progress with testing (issues with deploy keys due to permissions as) which has now been sorted.
 * Output required: Chris to add to cloning guidance and Brock to check
 * Also Jekyll update: affecting Prose input – Chris investigating. Worked on non-network latptop and in Virtual Machines.  Brock suggested could be issue re where switching account.
 * **Action**: Brock draft note re using multilingual options.
 * **Action**: Chris update UK cloning guidance re permissions, deploying keys 
 
-## 2. Multilingual
+## Multilingual
 * If not official UN language, more initial work required as icons etc only exist in the 6 official UN languages (Arabic, Chinese, English, French, Russian, Spanish).
 
-## 3. Naming, location and set up of shared platform and repositories 
+## Naming, location and set up of shared platform and repositories 
 * Brock/Phil preference for organisation and repository to be same name
 * Wider UK SDG team felt should include ‘SDG’ in naming rather than ‘2030’ as SDG more widely used term and that platform was perhaps too ‘techie’ a term. Use of ‘shared’ or ‘open’ welcomed.
 * Issue of future maintenance also to be discussed. Phil is meeting Jen Park to discuss longer term maintenance, support etc 
