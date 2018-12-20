@@ -6,6 +6,7 @@
 * Open SDG will use "semantic versioning" with each release, and countries can "tag" the version of Open SDG in the config.yml files. This guards against updates to open-sdg going live without a country’s permission – they can choose whether to update their repo.
 * We could guard against open-sdg pull requests going through using a ‘consensus’ approach. We can only merge PRs if two or more people approve the change.
 * **Action**: Brock to set up review requirements for pull-requests
+* **Action**: Brock to draft graphical architecture diagram
 
 ## Maps
 
