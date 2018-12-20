@@ -1,5 +1,6 @@
 ## Collaboration Call Archives
 
+- [[Collaboration Call: December 14, 2018]]
 - [[Collaboration Call: November 30, 2018]]
 - [[Technical Call: November 30, 2018]]
 - [[Collaboration Call: November 16, 2018]]
