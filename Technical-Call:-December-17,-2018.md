@@ -32,3 +32,8 @@ produced a trial SDMX indicator from our data and metadata.
 * UK uses Travis CI
 * In "Quick Start" for Open SDG docs, Brock details CircleCI setup, because it did not involve Ruby installation.
 * **Action**: Ann to investigate with Information Assurance whether there is anything relevant to FedRAMPs in the UK.
+
+## International
+
+* Planning visit to Rwanda 21-24 January
+* Having meetings with UNSD this month to discuss the DfID-UNSD project and how best to coordinate ONS support for Rwanda and Ghana. Advising on metadata template to improve upload efficiency to reporting sites.
