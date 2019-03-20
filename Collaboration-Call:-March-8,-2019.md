@@ -2,7 +2,8 @@
 
 **UK team**
 
-* UK’s new in-house developer Savvas Stephanides started 4 March and has been testing the Quick Start guidance. * UK contractor Doug will be available on an ad hoc basis over the next month or so for handover.
+* UK’s new in-house developer Savvas Stephanides started 4 March and has been testing the Quick Start guidance.
+* UK contractor Doug will be available on an ad hoc basis over the next month or so for handover.
 * Brock has been working with Savvas to learn how to clone the site. 
 * Maps - Chris has been testing latest version and liaising with Brock over some fixes. Test maps exist for Rwanda, and two UK maps have now been published.
 * Build time – Doug has worked to speed up the build repo time (scope to extend this to other users).
