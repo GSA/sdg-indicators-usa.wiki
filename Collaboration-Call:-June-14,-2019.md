@@ -35,7 +35,7 @@
 * Namibia - working with Veijo (developer) 
 * Reports of initial interest from Madagascar and South Africa 
 
-## 2. **Upcoming events/conferences
+## 2. **Upcoming events/conferences**
 
 N/A
 
