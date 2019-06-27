@@ -35,7 +35,11 @@
 * Namibia - working with Veijo (developer) 
 * Reports of initial interest from Madagascar and South Africa 
 
-**Next steps**
+## 2. **Upcoming events/conferences
+
+N/A
+
+## 3. **Next steps**
 
 * CODE is ready to go with Open SDG blog post. Send any additional comments by email. 
 * Brock will start working on bringing SDG Build and SDG Translations to version 1.
