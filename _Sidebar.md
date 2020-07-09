@@ -1,6 +1,6 @@
 # Collaboration Calls
 
-[[Latest Meeting Notes|Collaboration Call: April 3, 2020]]
+[[Latest Meeting Notes|Collaboration Call: June 5, 2020]]
 
 [[Archives]]
 
