@@ -1,5 +1,6 @@
 ## Collaboration Call Archives
 
+- [[Collaboration Call: December 4, 2020]]
 - [[Collaboration Call: November 6, 2020]]
 - [[Collaboration Call: July 10, 2020]]
 - [[Collaboration Call: June 5, 2020]]
